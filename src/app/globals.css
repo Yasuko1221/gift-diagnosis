@@ -30,3 +30,32 @@ html {
 ::selection {
   background-color: rgb(224 101 90 / 0.3);
 }
+
+/* ── Ken Burns animations (birthday slideshow) ── */
+@keyframes kenBurns1 {
+  0%   { transform: scale(1.0) translate(0%, 0%); }
+  100% { transform: scale(1.12) translate(-3%, -2%); }
+}
+@keyframes kenBurns2 {
+  0%   { transform: scale(1.08) translate(-2%, -1%); }
+  100% { transform: scale(1.0) translate(2%, 1%); }
+}
+@keyframes kenBurns3 {
+  0%   { transform: scale(1.0) translate(2%, 1%); }
+  100% { transform: scale(1.11) translate(-1.5%, -2.5%); }
+}
+@keyframes kenBurns4 {
+  0%   { transform: scale(1.06) translate(1%, -1.5%); }
+  100% { transform: scale(1.0) translate(-2%, 2%); }
+}
+
+.kb1 { animation: kenBurns1 linear forwards; }
+.kb2 { animation: kenBurns2 linear forwards; }
+.kb3 { animation: kenBurns3 linear forwards; }
+.kb4 { animation: kenBurns4 linear forwards; }
+
+@keyframes pulse-slow {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.6; }
+}
+.animate-pulse-slow { animation: pulse-slow 3s ease-in-out infinite; }
